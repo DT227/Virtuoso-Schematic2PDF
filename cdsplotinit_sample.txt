@@ -1,0 +1,15 @@
+sch2pdf|Sch2PDF PostScript: \
+	:manufacturer=Adobe: \
+	:type=epsfi: \
+	:spool=lp: \
+	:maximumPages#1: \
+	:resolution#300: \
+	:paperSize="16x11" 4800 3300:
+
+sch2pdf_color|Sch2PDF Color PostScript: \
+	:manufacturer=Adobe: \
+	:type=postscript2: \
+	:spool=lp: \
+	:maximumPages#1: \
+	:resolution#300: \
+	:paperSize="16x11" 4800 3300:
