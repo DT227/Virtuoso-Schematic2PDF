@@ -108,14 +108,14 @@ load("/your/path/sch2pdf.il")
 
 | 選項 | 預設 | 說明 |
 |---|---|---|
-| **PDF File** | 工作目錄下的 `<cell>.pdf`（`library` 模式為 `<library>.pdf`） | 同名檔案會**直接覆蓋** |
-| **Margin (pt)** | `5` | 白邊寬度，整數 |
-| **Auto rotate by text direction** | 開 | 圖橫躺時依文字方向轉正 |
-| **Open PDF when done** | 開 | 完成後自動開啟 PDF |
-| **Print level and cell name on each page** | 開 | 在每頁上方印標題，例如 `Level 1:  MyLib / bias_gen`；`library` 模式沒有 Level。只有一頁時不印 |
 | **Color** | 關 | 彩色輸出 |
 | **Darken light colors** | 開 | 加深太淺的顏色，只在勾選 Color 時有效 |
 | **Line width** | `0` | `0` 維持原樣，`1` 至少 1 pt，`2` 至少 2 pt |
+| **PDF File** | 工作目錄下的 `<cell>.pdf`（`library` 模式為 `<library>.pdf`） | 同名檔案會**直接覆蓋** |
+| **Margin (pt)** | `5` | 白邊寬度，整數 |
+| **Print level and cell name on each page** | 開 | 在每頁上方印標題，例如 `Level 1:  MyLib / bias_gen`；`library` 模式沒有 Level。只有一頁時不印 |
+| **Auto rotate by text direction** | 開 | 圖橫躺時依文字方向轉正 |
+| **Open PDF when done** | 開 | 完成後自動開啟 PDF |
 
 不論有沒有印標題，PDF 都會附上書籤，列出每一頁的名稱。
 

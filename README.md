@@ -108,14 +108,14 @@ Fields that do not apply to the current choices are grayed out.
 
 | Option | Default | Description |
 |---|---|---|
-| **PDF File** | `<cell>.pdf` in the working directory (`<library>.pdf` in `library` mode) | An existing file is **overwritten without asking** |
-| **Margin (pt)** | `5` | White margin, integer |
-| **Auto rotate by text direction** | On | Turn sideways drawings upright, based on the text direction |
-| **Open PDF when done** | On | Open the PDF after export |
-| **Print level and cell name on each page** | On | Print a title at the top of each page, such as `Level 1:  MyLib / bias_gen`. `library` mode has no level. Single-page PDFs get no title |
 | **Color** | Off | Color output |
 | **Darken light colors** | On | Darken colors that are too light. Only applies when Color is ticked |
 | **Line width** | `0` | `0` keeps the original width, `1` is at least 1 pt, `2` is at least 2 pt |
+| **PDF File** | `<cell>.pdf` in the working directory (`<library>.pdf` in `library` mode) | An existing file is **overwritten without asking** |
+| **Margin (pt)** | `5` | White margin, integer |
+| **Print level and cell name on each page** | On | Print a title at the top of each page, such as `Level 1:  MyLib / bias_gen`. `library` mode has no level. Single-page PDFs get no title |
+| **Auto rotate by text direction** | On | Turn sideways drawings upright, based on the text direction |
+| **Open PDF when done** | On | Open the PDF after export |
 
 The PDF always has bookmarks that name each page, with or without printed titles.
 

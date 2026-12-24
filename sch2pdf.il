@@ -32,7 +32,7 @@ sch2pdf_color|Sch2PDF Color PostScript: \
      user settings below.
 
   3. Add this line to your .cdsinit, or type it in the CIW:
-       load("/<your path>/sch2pdf.il")
+       load("/your/path/sch2pdf.il")
 
 USE
   Schematic window -> PDF -> Export PDF...   or type  S2Popen()  in the CIW.
@@ -638,23 +638,13 @@ procedure(S2PcreateForm()
       list(S2Plabel('lSkipCells "Skip Cells Below") 'row 9 'col 0)
       list(hiCreateStringField(?name 'pSkipCells ?value "") 'row 9 'col 1)
 
-      list(S2Plabel('lOutput "PDF File") 'row 10 'col 0)
-      list(hiCreateStringField(?name 'pOutput ?value "") 'row 10 'col 1)
-      list(S2Plabel('lMargin "Margin (pt)") 'row 11 'col 0)
-      list(hiCreateIntField(?name 'pMargin ?value 5 ?range list(0 nil)) 'row 11 'col 1)
-      list(hiCreateBooleanButton(?name 'pRotate ?buttonText "Auto rotate by text direction"
-             ?value t) 'row 12 'col 1)
-      list(hiCreateBooleanButton(?name 'pOpen ?buttonText "Open PDF when done"
-             ?value t) 'row 13 'col 1)
-      list(hiCreateBooleanButton(?name 'pStamp ?buttonText "Print level and cell name on each page"
-             ?value t) 'row 14 'col 1)
       list(hiCreateBooleanButton(?name 'pColor ?buttonText "Color"
-             ?value nil ?callback update) 'row 15 'col 1)
+             ?value nil ?callback update) 'row 10 'col 1)
       list(hiCreateBooleanButton(?name 'pDarken ?buttonText "Darken light colors"
-             ?value t) 'row 16 'col 1)
-      list(S2Plabel('lLineWidth "Line width") 'row 17 'col 0)
+             ?value t) 'row 11 'col 1)
+      list(S2Plabel('lLineWidth "Line width") 'row 12 'col 0)
       list(hiCreateScaleField(?name 'pLineWidth ?prompt "" ?value 0 ?range 0:2)
-           'row 17 'col 1)
+           'row 12 'col 1)
       ; names of the three slider positions: left, middle, right
       list(hiCreateGridLayout('S2PwidthBox ?items list(
              list(hiCreateLabel(?name 'lWidth0 ?labelText "0 (Default)"
@@ -666,7 +656,17 @@ procedure(S2PcreateForm()
              list('col_stretch 0 1)
              list('col_stretch 1 1)
              list('col_stretch 2 1)))
-           'row 18 'col 1)
+           'row 13 'col 1)
+      list(S2Plabel('lOutput "PDF File") 'row 14 'col 0)
+      list(hiCreateStringField(?name 'pOutput ?value "") 'row 14 'col 1)
+      list(S2Plabel('lMargin "Margin (pt)") 'row 15 'col 0)
+      list(hiCreateIntField(?name 'pMargin ?value 5 ?range list(0 nil)) 'row 15 'col 1)
+      list(hiCreateBooleanButton(?name 'pStamp ?buttonText "Print level and cell name on each page"
+             ?value t) 'row 16 'col 1)
+      list(hiCreateBooleanButton(?name 'pRotate ?buttonText "Auto rotate by text direction"
+             ?value t) 'row 17 'col 1)
+      list(hiCreateBooleanButton(?name 'pOpen ?buttonText "Open PDF when done"
+             ?value t) 'row 18 'col 1)
       list('col_stretch 0 0)
       list('col_stretch 1 1)
       list('col_stretch 2 0)
